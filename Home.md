@@ -84,3 +84,16 @@ Según los datos proporcionados en la web de Kaggle, las variables de los datase
 | __Cabin__ | Cabin Number | |
 | __Embarked__ | Port of Embarkation | |  
 
+# Estrategias y Analisis aplicados
+
+Poner tipos de analisis y descripcion
+
+# Descripcion de Ficheros y Carpetas del Repositorio
+
+Modelos y Tests
+
+# Tabla de Tareas del equipo.
+
+Tabla
+
+
