@@ -2,7 +2,7 @@ Welcome to the TitanicDataCleaning wiki!
 
 Este Repositorio contiene los datos generales para este proyecto, **Practica 2** de la asignatura M2.851 - Tipología y ciclo de vida de los datos del Master en Ciencia de Datos de la Universitat Oberta de Catalunya en el periodo 2020-2021.
 
-**Desarrollado por los alumnos Francisco Javier Melchor y Enrique Otero. **  
+__Desarrollado por los alumnos Francisco Javier Melchor y Enrique Otero.__  
 
 # Presentación
 En esta práctica se elabora un caso práctico orientado a aprender a identificar los datos relevantes para un proyecto analítico y usar las herramientas de integración, limpieza, validación y análisis de las mismas. Para hacer esta práctica tendréis que trabajar en grupos de 2 personas. Tendréis que entregar un solo archivo con el enlace Github ([GitHub](https://github.com)) donde se encuentren las soluciones incluyendo los nombres de los componentes del equipo. Podéis utilizar la Wiki de Github para describir vuestro equipo y los diferentes archivos que corresponden a vuestra entrega. Cada miembro del equipo tendrá que contribuir con su usuario Github. Aunque no se trata del mismo enunciado, los siguientes ejemplos de ediciones anteriores os pueden servir como guía:
@@ -64,9 +64,9 @@ manera, predecir si un pasajero dado va a sobrevivir o no.
 
 El enlace de descarga de este ejemplo contiene tres ficheros:  
 
-1. train.csv. Se trata del dataset test sobre el que entrenamos a nuestros modelos de analítica.
-2. test.csv. Es el dataset donde probamos, con nuevos datos, nuestros modelos de analítica. Para este caso no se incluye el resultado (variable dependiente Survived) ya que es el objetivo del concurso.
-3. gender_submission.csv. Contiene un ejemplo de como debe presentarse el formato de salida con el resultado de nuestros modelos. Se trata de un conjunto de predicciones que asumen que todas y solo mujeres sobreviven.  
+1. __train.csv.__ Se trata del dataset test sobre el que entrenamos a nuestros modelos de analítica.
+2. __test.csv.__ Es el dataset donde probamos, con nuevos datos, nuestros modelos de analítica. Para este caso no se incluye el resultado (variable dependiente Survived) ya que es el objetivo del concurso.
+3. __gender_submission.csv.__ Contiene un ejemplo de como debe presentarse el formato de salida con el resultado de nuestros modelos. Se trata de un conjunto de predicciones que asumen que todas y solo mujeres sobreviven.  
 
 Según los datos proporcionados en la web de Kaggle, las variables de los datasets son:
 
