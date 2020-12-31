@@ -37,9 +37,8 @@ El objetivo de esta actividad será el tratamiento de un dataset, que puede ser 
 bien cualquier dataset libre disponible en Kaggle (https://www.kaggle.com). Algunos ejemplos de dataset
 con los que podéis trabajar son:  
 
-Red Wine Quality (https://www.kaggle.com/uciml/red-wine-quality-cortez-et-al-2009)  
-
-Titanic: Machine Learning from Disaster (https://www.kaggle.com/c/titanic)  
+- Red Wine Quality (https://www.kaggle.com/uciml/red-wine-quality-cortez-et-al-2009)  
+- Titanic: Machine Learning from Disaster (https://www.kaggle.com/c/titanic)  
 
 El último ejemplo corresponde a una competición activa de Kaggle de manera que, opcionalmente, podéis
 aprovechar el trabajo realizado durante la práctica para entrar en esta competición.
@@ -62,13 +61,9 @@ manera, predecir si un pasajero dado va a sobrevivir o no.
 
 El enlace de descarga de este ejemplo contiene tres ficheros:  
 
-train.csv. Se trata del dataset test sobre el que entrenamos a nuestros modelos de analítica.
-test.csv. Es el dataset donde probamos, con nuevos datos, nuestros modelos de analítica.
-Para este caso no se incluye el resultado (variable dependiente Survived) ya que es el objetivo
-del concurso.
-gender_submission.csv. Contiene un ejemplo de como debe presentarse el formato de salida con el
-resultado de nuestros modelos. Se trata de un conjunto de predicciones que asumen que todas y solo
-mujeres sobreviven.  
+1. train.csv. Se trata del dataset test sobre el que entrenamos a nuestros modelos de analítica.
+2. test.csv. Es el dataset donde probamos, con nuevos datos, nuestros modelos de analítica. Para este caso no se incluye el resultado (variable dependiente Survived) ya que es el objetivo del concurso.
+3. gender_submission.csv. Contiene un ejemplo de como debe presentarse el formato de salida con el resultado de nuestros modelos. Se trata de un conjunto de predicciones que asumen que todas y solo mujeres sobreviven.  
 
 Según los datos proporcionados en la web de Kaggle, las variables de los datasets son:
 
