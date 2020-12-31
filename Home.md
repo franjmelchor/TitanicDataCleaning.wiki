@@ -2,7 +2,7 @@ Welcome to the TitanicDataCleaning wiki!
 
 Este Repositorio contiene los datos generales para este proyecto, **Practica 2** de la asignatura M2.851 - Tipología y ciclo de vida de los datos del Master en Ciencia de Datos de la Universitat Oberta de Catalunya en el periodo 2020-2021.
 
-**Desarrollado por los alumnos Francisco Javier Melchor y Enrique Otero. **
+**Desarrollado por los alumnos Francisco Javier Melchor y Enrique Otero. **  
 
 # Presentación
 En esta práctica se elabora un caso práctico orientado a aprender a identificar los datos relevantes para un proyecto analítico y usar las herramientas de integración, limpieza, validación y análisis de las mismas. Para hacer esta práctica tendréis que trabajar en grupos de 2 personas. Tendréis que entregar un solo archivo con el enlace Github ([GitHub](https://github.com)) donde se encuentren las soluciones incluyendo los nombres de los componentes del equipo. Podéis utilizar la Wiki de Github para describir vuestro equipo y los diferentes archivos que corresponden a vuestra entrega. Cada miembro del equipo tendrá que contribuir con su usuario Github. Aunque no se trata del mismo enunciado, los siguientes ejemplos de ediciones anteriores os pueden servir como guía:
@@ -37,7 +37,8 @@ El objetivo de esta actividad será el tratamiento de un dataset, que puede ser 
 bien cualquier dataset libre disponible en Kaggle (https://www.kaggle.com). Algunos ejemplos de dataset
 con los que podéis trabajar son:  
 
-Red Wine Quality (https://www.kaggle.com/uciml/red-wine-quality-cortez-et-al-2009)
+Red Wine Quality (https://www.kaggle.com/uciml/red-wine-quality-cortez-et-al-2009)  
+
 Titanic: Machine Learning from Disaster (https://www.kaggle.com/c/titanic)  
 
 El último ejemplo corresponde a una competición activa de Kaggle de manera que, opcionalmente, podéis
