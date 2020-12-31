@@ -44,6 +44,9 @@ El último ejemplo corresponde a una competición activa de Kaggle de manera que
 aprovechar el trabajo realizado durante la práctica para entrar en esta competición.
 
 # Descripcion del dataset.
+Para nuestra practica especifica hemos elegido el dataset asociado al ejemplo de Kaggle:  
+__Titanic: Machine Learnin from Disaster__  
+
 El hundimiento del Titanic es uno de los naufragios más trágicos de la historia.  
 
 El 15 de abril de 1912, durante su viaje inaugural, el RMS Titanic, ampliamente considerado “insumergible”,
