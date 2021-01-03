@@ -10,11 +10,13 @@ En esta práctica se elabora un caso práctico orientado a aprender a identifica
 - Ejemplo complejo (archivo adjunto).
 
 # Competencias
-En esta práctica se desarrollan las siguientes competencias del Máster de Data Science:
+En esta práctica se desarrollan las siguientes competencias del Máster de Data Science:  
+
 A. Capacidad de analizar un problema en el nivel de abstracción adecuado a cada situación y aplicar las
-habilidades y conocimientos adquiridos para abordarlo y resolverlo.
+habilidades y conocimientos adquiridos para abordarlo y resolverlo.  
+
 B.Capacidad para aplicar las técnicas específicas de tratamiento de datos (integración, transformación,
-limpieza y validación) para su posterior análisis.
+limpieza y validación) para su posterior análisis.  
 
 # Objetivos
 Los objetivos concretos de esta práctica son:
