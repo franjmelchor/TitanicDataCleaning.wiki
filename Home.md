@@ -117,7 +117,7 @@ Este Repositorio de GitHub contiene la siguiente estructura de carpetas y ficher
 
 - Carpeta __DataSetsResults__. Contiene los ficheros tras aplicar todos los procesos de limpieza y selección y previamente a aplicar los modelos de clasificación:
 
-__Es importante adelantar aquí que, para poder evaluar el rendimiento de nuestros modelos, el fichero original de Kaggle (__train.csv.__) se ha particionado a su vez en subsets de entrenamiento y prueba. Debido fundamentalmente a que el fichero de prueba en Kaggle (__test.csv.__) no incluia el resultado y por lo tanto no es valido para verificar el rendimiento de los modelos de clasificación.??  
+__Es importante adelantar aquí que, para poder evaluar el rendimiento de nuestros modelos, el fichero original de Kaggle (__train.csv.__) se ha particionado a su vez en subsets de entrenamiento y prueba. Debido fundamentalmente a que el fichero de prueba en Kaggle (__test.csv.__) no incluia el resultado y por lo tanto no es valido para verificar el rendimiento de los modelos de clasificación.__
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;__ttc_train_clean.csv__ Es el fichero final limpio usado para el entrenamiento de nuestros modelos de clasificación.  
 
