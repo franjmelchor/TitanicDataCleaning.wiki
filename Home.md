@@ -103,8 +103,20 @@ Este Repositorio de GitHub contiene la siguiente estructura de carpetas y ficher
 
 - Fichero __M2851 - Tipología y ciclo de vida de los datos - Practica2 FM-EO.Rmd__. Se trata del fichero en formato R Markdown con el ejercicio completo, incluyendo el codigo R, comentarios y respuestas a todas y cada una de las preguntas del enunciado.
 
-- 
+- Fichero __M2851---Tipología-y-ciclo-de-vida-de-los-datos---Practica2-FM-EO.pdf__. Es el fichero pdf que general el fichero R Markdown anterior y contiene a memoria completa de la practica, incluyendo tambien el codigo R, comentarios y respuestas a todas y cada una de las preguntas del enunciado.
 
+- Fichero __M2851 - Tipología y ciclo de vida de los datos - Practica2 FM-EO.R__. Es un fichero similar a los dos anteriores aunque solo contiene el codigo R de la practica completa.
 
+- Carpeta __Data__. Contiene los ficheros originales descargados de Kaggle y usados en nuestros analisis.
 
+__train.csv.__ Se trata del dataset test sobre el que entrenamos a nuestros modelos de analítica.
+__test.csv.__ Es el dataset donde probamos, con nuevos datos, nuestros modelos de analítica. Para este caso no se incluye el resultado (variable dependiente Survived) ya que es el objetivo del concurso.
+__gender_submission.csv.__ Contiene un ejemplo de como debe presentarse el formato de salida con el resultado de nuestros modelos. Se trata de un conjunto de predicciones que asumen que todas y solo mujeres sobreviven.  
 
+- Carpeta __DataSetsResults__. Contiene los ficheros tras aplicar todos los procesos de limpieza y selección y previamente a aplicar los modelos de clasificación:
+
+**Es importante adelantar aquí que, para poder evaluar el rendimiento de nuestros modelos, el fichero original de Kaggle (__train.csv.__) se ha particionado a su vez en subsets de entrenamiento y prueba. Debido fundamentalmente a que el fichero de prueba en Kaggle (__test.csv.__) no incluia el resultado y por lo tanto no es valido para verificar el rendimiento de los modelos de clasificación.
+__ttc_train_clean.csv__ Es el fichero final limpio usado para el entrenamiento de nuestros modelos de clasificación.
+__ttc_test_clean.csv__ Es el fichero final limpio usado para verificar el rendimiento de nuestros modelos de clasificación.
+
+Adicionalmente en esta carpeta se incluye el fichero __Kaggle_test_results.csv__ que es nuestro resultado de clasificación para el problema de Kaggle.
