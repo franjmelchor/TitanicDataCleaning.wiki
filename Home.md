@@ -88,14 +88,19 @@ Según los datos proporcionados en la web de Kaggle, las variables de los datase
 
 # Estrategias y Analisis aplicados
 
-Poner tipos de analisis y descripcion
+Se han planteado y desarrollado 2 tipos de estrategias de analisis de los datos:  
+
+1. __Analisis estadistico inferencial__ centrado en 2 contrastes de Hipotesis.  
+
+2. __Modelizacion predictiva__ aplicando 3 modelos de clasificacion (regresion logistica, Random Forest y
+SupportVector Machine - SVM).  
 
 # Descripcion de Ficheros y Carpetas del Repositorio
 
-Modelos y Tests
+Este Repositorio de GitHub contiene la siguiente estructura de carpetas y ficheros:
 
-# Tabla de Tareas del equipo.
 
-Tabla
+
+
 
 
