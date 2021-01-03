@@ -93,13 +93,17 @@ Se han planteado y desarrollado 2 tipos de estrategias de analisis de los datos:
 1. __Analisis estadistico inferencial__ centrado en 2 contrastes de Hipotesis.  
 
 2. __Modelizacion predictiva__ aplicando 3 modelos de clasificacion (regresion logistica, Random Forest y
-SupportVector Machine - SVM).  
+Support Vector Machine - SVM).  
 
 # Descripcion de Ficheros y Carpetas del Repositorio
 
 Este Repositorio de GitHub contiene la siguiente estructura de carpetas y ficheros:
 
+- Fichero __M2.851_20201_Practica2.pdf__. Es el enunciado de la practica con las preguntas y formato de los documentos a entrear entre otras cosas.
 
+- Fichero __M2851 - Tipología y ciclo de vida de los datos - Practica2 FM-EO.Rmd__. Se trata del fichero en formato R Markdown con el ejercicio completo, incluyendo el codigo R, comentarios y respuestas a todas y cada una de las preguntas del enunciado.
+
+- 
 
 
 
