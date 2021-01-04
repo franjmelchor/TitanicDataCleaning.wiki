@@ -99,7 +99,7 @@ Support Vector Machine - SVM).
 
 Este Repositorio de GitHub contiene la siguiente estructura de carpetas y ficheros:
 
-- Fichero __M2.851_20201_Practica2.pdf__. Es el enunciado de la practica con las preguntas y formato de los documentos a entrear entre otras cosas.
+- Fichero __M2.851_20201_Practica2.pdf__. Es el enunciado de la practica con las preguntas y formato de los documentos a entregar entre otras cosas.
 
 - Fichero __M2851 - Tipología y ciclo de vida de los datos - Practica2 FM-EO.Rmd__. Se trata del fichero en formato R Markdown con el ejercicio completo, incluyendo el codigo R, comentarios y respuestas a todas y cada una de las preguntas del enunciado.
 
